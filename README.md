@@ -7,13 +7,13 @@
 # José Dinamarca
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1500&color=58A6FF&center=true&vCenter=true&width=640&height=40&lines=Desarrollador+Full+Stack+Junior;Python%2C+Flask%2C+JavaScript%2C+SQL">
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1500&color=0969DA&center=true&vCenter=true&width=640&height=40&lines=Desarrollador+Full+Stack+Junior;Python%2C+Flask%2C+JavaScript%2C+SQL">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1500&color=2F81F7&center=true&vCenter=true&width=640&height=40&lines=Desarrollador+Full+Stack+Junior;Python%2C+Flask%2C+JavaScript%2C+SQL" alt="Desarrollador Full Stack Junior | Python, Flask, JavaScript, SQL" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1500&color=58A6FF&center=true&vCenter=true&width=640&height=40&lines=Desarrollador+Full+Stack+Junior;Python%2C+Flask%2C+FastAPI%2C+React%2C+Kotlin%2C+SQL">
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1500&color=0969DA&center=true&vCenter=true&width=640&height=40&lines=Desarrollador+Full+Stack+Junior;Python%2C+Flask%2C+FastAPI%2C+React%2C+Kotlin%2C+SQL">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1500&color=2F81F7&center=true&vCenter=true&width=640&height=40&lines=Desarrollador+Full+Stack+Junior;Python%2C+Flask%2C+FastAPI%2C+React%2C+Kotlin%2C+SQL" alt="Desarrollador Full Stack Junior | Python, Flask, FastAPI, React, Kotlin, SQL" />
 </picture>
 
 Ingeniero de Ejecución en Computación e Informática y docente de programación.<br/>
-Construyo aplicaciones web completas, del modelo de datos al panel de administración.
+Construyo aplicaciones web completas, del modelo de datos al panel de administración, y apps Android que funcionan sin internet.
 
 <br/>
 
@@ -28,16 +28,16 @@ Construyo aplicaciones web completas, del modelo de datos al panel de administra
 
 <br/>
 
-[Proyectos](#proyectos-destacados) · [Stack](#stack) · [Experiencia](#experiencia) · [Educación](#educación-y-certificaciones) · [English](#english)
+[Proyectos web](#proyectos-web) · [Apps móviles](#aplicaciones-móviles) · [Stack](#stack) · [Experiencia](#experiencia) · [Educación](#educación-y-certificaciones) · [English](#english)
 
 </div>
 
 <br/>
 
-## Proyectos Destacados
+## Proyectos Web
 
 <div align="center">
-<img width="1383" height="159" alt="Banner de GunplaScrapper-Chile" src="https://github.com/user-attachments/assets/8480f5be-0606-459f-90d2-0327d0de9b2e" />
+<a href="https://github.com/Jose94D/GunplaScrapper-Chile"><img width="1383" height="159" alt="Banner de GunplaScrapper-Chile" src="https://github.com/user-attachments/assets/8480f5be-0606-459f-90d2-0327d0de9b2e" /></a>
 </div>
 
 ### GunplaScrapper-Chile
@@ -59,49 +59,30 @@ Construyo aplicaciones web completas, del modelo de datos al panel de administra
 <br/>
 
 <div align="center">
-<img width="1383" height="159" alt="Banner de DynamicLanding" src="https://github.com/user-attachments/assets/3178d870-a799-40e6-87ae-c81aacc0abc0" />
+<a href="https://github.com/Jose94D/DynamicLanding"><img width="1383" height="159" alt="Banner de DynamicLanding" src="https://github.com/user-attachments/assets/3178d870-a799-40e6-87ae-c81aacc0abc0" /></a>
 </div>
 
 ### DynamicLanding
 > CMS modular para crear y administrar landing pages comerciales
 
 <table>
-<tr><td>🔐 <b>Panel privado</b></td><td>Autenticación y modelo de datos diseñado a medida</td></tr>
-<tr><td>✍️ <b>Blog</b></td><td>CRUD completo, control de visibilidad y orden de los módulos</td></tr>
-<tr><td>🔎 <b>SEO</b></td><td>Meta título, descripción y Open Graph editables desde el panel, sin tocar código</td></tr>
-<tr><td>📊 <b>Analítica</b></td><td>Tráfico con gráficos interactivos por año y mes</td></tr>
+<tr><td>🧩 <b>Arquitectura</b></td><td>API REST en FastAPI, panel en React + TypeScript y landing renderizada en el servidor. Migrado desde Flask + SQLite</td></tr>
+<tr><td>🔐 <b>Panel privado</b></td><td>Secciones que se activan, ocultan y reordenan arrastrando, sin tocar código</td></tr>
+<tr><td>✍️ <b>Blog y SEO</b></td><td>Editor enriquecido con borradores y vista previa; meta título, descripción y Open Graph editables</td></tr>
+<tr><td>🗄️ <b>Datos</b></td><td>MySQL / MariaDB con SQLAlchemy 2 y migraciones con Alembic</td></tr>
+<tr><td>🛡️ <b>Seguridad</b></td><td>Sesión <code>httpOnly</code>, tokens CSRF, límite de intentos de login y HTML saneado</td></tr>
+<tr><td>📊 <b>Analítica</b></td><td>Visitas por semana, mes y año, con consentimiento de cookies según la Ley 21.719</td></tr>
+<tr><td>🧪 <b>Tests</b></td><td>pytest contra una base MySQL real</td></tr>
 </table>
 
-![Python](https://img.shields.io/badge/Python-30363D?style=flat&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-30363D?style=flat&logo=flask&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-30363D?style=flat&logo=sqlite&logoColor=white) ![Jinja2](https://img.shields.io/badge/Jinja2-30363D?style=flat&logo=jinja&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-30363D?style=flat&logo=bootstrap&logoColor=white) ![Chart.js](https://img.shields.io/badge/Chart.js-30363D?style=flat&logo=chartdotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-30363D?style=flat&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-30363D?style=flat&logo=fastapi&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-30363D?style=flat&logo=sqlalchemy&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-30363D?style=flat&logo=mysql&logoColor=white) ![React](https://img.shields.io/badge/React-30363D?style=flat&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-30363D?style=flat&logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-30363D?style=flat&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-30363D?style=flat&logo=tailwindcss&logoColor=white) ![Jinja2](https://img.shields.io/badge/Jinja2-30363D?style=flat&logo=jinja&logoColor=white) ![Chart.js](https://img.shields.io/badge/Chart.js-30363D?style=flat&logo=chartdotjs&logoColor=white)
 
 [![Ver repositorio](https://img.shields.io/badge/Ver_repositorio-2F81F7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jose94D/DynamicLanding)
 
 <br/>
 
 <div align="center">
-<img width="1383" height="159" alt="visenda_banner" src="https://github.com/user-attachments/assets/ed2213c0-7453-4d1b-baa0-94e89c5fc99e" />
-</div>
-
-### Visenda
-> App Android para visitadores en terreno, 100% offline
-
-<table>
-<tr><td>📥 <b>Importación</b></td><td>Kardex de clientes desde Excel con lector <code>.xlsx</code> propio: detecta columnas, agrupa oficinas y reimporta sin duplicar</td></tr>
-<tr><td>🔄 <b>Ciclos por empresa</b></td><td>Frecuencias por categoría, varias empresas a la vez y aviso de clientes en riesgo</td></tr>
-<tr><td>🗺️ <b>Ruta óptima</b></td><td>Optimizador propio con ventanas de horario y colación; rutas y mapas offline con Valhalla y MapLibre</td></tr>
-<tr><td>🔒 <b>Seguridad</b></td><td>Base de datos cifrada con SQLCipher (AES-256), bloqueo biométrico y respaldo cifrado</td></tr>
-<tr><td>🛡️ <b>Privacidad</b></td><td>Sin servidor ni cuentas: los datos no salen del teléfono. Diseñada considerando la Ley 21.719</td></tr>
-<tr><td>⚙️ <b>CI</b></td><td>Cada push compila el APK en GitHub Actions</td></tr>
-</table>
-
-![Kotlin](https://img.shields.io/badge/Kotlin-30363D?style=flat&logo=kotlin&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-30363D?style=flat&logo=jetpackcompose&logoColor=white) ![Android](https://img.shields.io/badge/Android-30363D?style=flat&logo=android&logoColor=white) ![Room](https://img.shields.io/badge/Room-30363D?style=flat) ![SQLCipher](https://img.shields.io/badge/SQLCipher-30363D?style=flat&logo=sqlite&logoColor=white) ![MapLibre](https://img.shields.io/badge/MapLibre-30363D?style=flat&logo=maplibre&logoColor=white) ![Valhalla](https://img.shields.io/badge/Valhalla-30363D?style=flat) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-30363D?style=flat&logo=githubactions&logoColor=white)
-
-[![Ver repositorio](https://img.shields.io/badge/Ver_repositorio-2F81F7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jose94D/Visenda)
-
-<br/>
-
-<div align="center">
-<img width="1383" height="159" alt="seminario_banner" src="https://github.com/user-attachments/assets/45abc2e0-fd7a-4f44-ab04-f8503678971f" />
+<a href="https://github.com/Jose94D/Seminario-de-titulo-E-commerce"><img width="1383" height="159" alt="seminario_banner" src="https://github.com/user-attachments/assets/45abc2e0-fd7a-4f44-ab04-f8503678971f" /></a>
 </div>
 
 ### Seminario de título: E-commerce MERN
@@ -125,13 +106,45 @@ Construyo aplicaciones web completas, del modelo de datos al panel de administra
 
 <br/>
 
+## Aplicaciones Móviles
+
+<div align="center">
+<a href="https://github.com/Jose94D/Visenda"><img width="1383" height="159" alt="Banner de Visenda" src="https://github.com/user-attachments/assets/ed2213c0-7453-4d1b-baa0-94e89c5fc99e" /></a>
+</div>
+
+**Visenda:** visitas en terreno 100% offline. Importa clientes desde Excel, calcula la ruta óptima del día con un optimizador propio y cifra los datos con AES-256.
+
+[![Descargar APK](https://img.shields.io/badge/Descargar_APK-2EA043?style=flat&logo=android&logoColor=white)](https://github.com/Jose94D/Visenda/releases/latest) [![Ver repositorio](https://img.shields.io/badge/Ver_repositorio-2F81F7?style=flat&logo=github&logoColor=white)](https://github.com/Jose94D/Visenda) ![Kotlin](https://img.shields.io/badge/Kotlin-30363D?style=flat&logo=kotlin&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-30363D?style=flat&logo=jetpackcompose&logoColor=white) ![SQLCipher](https://img.shields.io/badge/SQLCipher-30363D?style=flat&logo=sqlite&logoColor=white) ![MapLibre](https://img.shields.io/badge/MapLibre-30363D?style=flat&logo=maplibre&logoColor=white)
+
+<br/>
+
+<div align="center">
+<a href="https://github.com/Jose94D/OtamaTab"><img width="1383" height="159" alt="Banner de OtamaTab" src="./otamatab_banner.png" /></a>
+</div>
+
+**OtamaTab:** convierte tablaturas y archivos de Guitar Pro en tabs para Otamatone, con lector de archivos, sintetizador y detector de tono propios.
+
+[![Descargar APK](https://img.shields.io/badge/Descargar_APK-2EA043?style=flat&logo=android&logoColor=white)](https://github.com/Jose94D/OtamaTab/releases/latest) [![Ver repositorio](https://img.shields.io/badge/Ver_repositorio-2F81F7?style=flat&logo=github&logoColor=white)](https://github.com/Jose94D/OtamaTab) ![Kotlin](https://img.shields.io/badge/Kotlin-30363D?style=flat&logo=kotlin&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-30363D?style=flat&logo=jetpackcompose&logoColor=white)
+
+<br/>
+
+<div align="center">
+<a href="https://github.com/Jose94D/RecetarioCafe"><img width="1383" height="159" alt="Banner de RecetarioCafe" src="./recetario_banner.png" /></a>
+</div>
+
+**RecetarioCafe:** 19 recetas de café paso a paso, con cronómetro de extracción e ilustraciones dibujadas en código. 100% offline.
+
+[![Ver repositorio](https://img.shields.io/badge/Ver_repositorio-2F81F7?style=flat&logo=github&logoColor=white)](https://github.com/Jose94D/RecetarioCafe) ![Kotlin](https://img.shields.io/badge/Kotlin-30363D?style=flat&logo=kotlin&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-30363D?style=flat&logo=jetpackcompose&logoColor=white)
+
+<br/>
+
 ## Stack
 
 **Lo uso en mis proyectos**
 
 <table>
-<tr><td><b>Backend</b></td><td><img alt="Python" src="https://img.shields.io/badge/Python-30363D?style=flat&amp;logo=python&amp;logoColor=white"> <img alt="Flask" src="https://img.shields.io/badge/Flask-30363D?style=flat&amp;logo=flask&amp;logoColor=white"> <img alt="Flask Blueprints" src="https://img.shields.io/badge/Flask_Blueprints-30363D?style=flat"> <img alt="Jinja2" src="https://img.shields.io/badge/Jinja2-30363D?style=flat&amp;logo=jinja&amp;logoColor=white"> <img alt="Autenticación" src="https://img.shields.io/badge/Autenticación-30363D?style=flat"> <img alt="Paneles de administración" src="https://img.shields.io/badge/Paneles_de_administración-30363D?style=flat"> <img alt="Web scraping" src="https://img.shields.io/badge/Web_scraping-30363D?style=flat"> <img alt="Requests" src="https://img.shields.io/badge/Requests-30363D?style=flat"> <img alt="BeautifulSoup4" src="https://img.shields.io/badge/BeautifulSoup4-30363D?style=flat"> <img alt="APScheduler" src="https://img.shields.io/badge/APScheduler-30363D?style=flat"> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-30363D?style=flat&amp;logo=nodedotjs&amp;logoColor=white"> <img alt="Express" src="https://img.shields.io/badge/Express-30363D?style=flat&amp;logo=express&amp;logoColor=white"> <img alt="JWT" src="https://img.shields.io/badge/JWT-30363D?style=flat&amp;logo=jsonwebtokens&amp;logoColor=white"></td></tr>
-<tr><td><b>Frontend</b></td><td><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-30363D?style=flat&amp;logo=javascript&amp;logoColor=white"> <img alt="React" src="https://img.shields.io/badge/React-30363D?style=flat&amp;logo=react&amp;logoColor=white"> <img alt="Redux Toolkit" src="https://img.shields.io/badge/Redux_Toolkit-30363D?style=flat&amp;logo=redux&amp;logoColor=white"> <img alt="HTML5" src="https://img.shields.io/badge/HTML5-30363D?style=flat&amp;logo=html5&amp;logoColor=white"> <img alt="CSS3" src="https://img.shields.io/badge/CSS3-30363D?style=flat&amp;logo=css3&amp;logoColor=white"> <img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-30363D?style=flat&amp;logo=bootstrap&amp;logoColor=white"> <img alt="Chart.js" src="https://img.shields.io/badge/Chart.js-30363D?style=flat&amp;logo=chartdotjs&amp;logoColor=white"> <img alt="Diseño responsivo" src="https://img.shields.io/badge/Diseño_responsivo-30363D?style=flat"></td></tr>
+<tr><td><b>Backend</b></td><td><img alt="Python" src="https://img.shields.io/badge/Python-30363D?style=flat&amp;logo=python&amp;logoColor=white"> <img alt="Flask" src="https://img.shields.io/badge/Flask-30363D?style=flat&amp;logo=flask&amp;logoColor=white"> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-30363D?style=flat&amp;logo=fastapi&amp;logoColor=white"> <img alt="SQLAlchemy" src="https://img.shields.io/badge/SQLAlchemy-30363D?style=flat&amp;logo=sqlalchemy&amp;logoColor=white"> <img alt="Flask Blueprints" src="https://img.shields.io/badge/Flask_Blueprints-30363D?style=flat"> <img alt="Jinja2" src="https://img.shields.io/badge/Jinja2-30363D?style=flat&amp;logo=jinja&amp;logoColor=white"> <img alt="Autenticación" src="https://img.shields.io/badge/Autenticación-30363D?style=flat"> <img alt="Paneles de administración" src="https://img.shields.io/badge/Paneles_de_administración-30363D?style=flat"> <img alt="Web scraping" src="https://img.shields.io/badge/Web_scraping-30363D?style=flat"> <img alt="Requests" src="https://img.shields.io/badge/Requests-30363D?style=flat"> <img alt="BeautifulSoup4" src="https://img.shields.io/badge/BeautifulSoup4-30363D?style=flat"> <img alt="APScheduler" src="https://img.shields.io/badge/APScheduler-30363D?style=flat"> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-30363D?style=flat&amp;logo=nodedotjs&amp;logoColor=white"> <img alt="Express" src="https://img.shields.io/badge/Express-30363D?style=flat&amp;logo=express&amp;logoColor=white"> <img alt="JWT" src="https://img.shields.io/badge/JWT-30363D?style=flat&amp;logo=jsonwebtokens&amp;logoColor=white"></td></tr>
+<tr><td><b>Frontend</b></td><td><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-30363D?style=flat&amp;logo=javascript&amp;logoColor=white"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-30363D?style=flat&amp;logo=typescript&amp;logoColor=white"> <img alt="React" src="https://img.shields.io/badge/React-30363D?style=flat&amp;logo=react&amp;logoColor=white"> <img alt="Redux Toolkit" src="https://img.shields.io/badge/Redux_Toolkit-30363D?style=flat&amp;logo=redux&amp;logoColor=white"> <img alt="HTML5" src="https://img.shields.io/badge/HTML5-30363D?style=flat&amp;logo=html5&amp;logoColor=white"> <img alt="CSS3" src="https://img.shields.io/badge/CSS3-30363D?style=flat&amp;logo=css3&amp;logoColor=white"> <img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-30363D?style=flat&amp;logo=bootstrap&amp;logoColor=white"> <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-30363D?style=flat&amp;logo=tailwindcss&amp;logoColor=white"> <img alt="Chart.js" src="https://img.shields.io/badge/Chart.js-30363D?style=flat&amp;logo=chartdotjs&amp;logoColor=white"> <img alt="Diseño responsivo" src="https://img.shields.io/badge/Diseño_responsivo-30363D?style=flat"></td></tr>
 <tr><td><b>Móvil</b></td><td><img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-30363D?style=flat&amp;logo=kotlin&amp;logoColor=white"> <img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack_Compose-30363D?style=flat&amp;logo=jetpackcompose&amp;logoColor=white"> <img alt="Android" src="https://img.shields.io/badge/Android-30363D?style=flat&amp;logo=android&amp;logoColor=white"> <img alt="Room" src="https://img.shields.io/badge/Room-30363D?style=flat"> <img alt="MapLibre" src="https://img.shields.io/badge/MapLibre-30363D?style=flat&amp;logo=maplibre&amp;logoColor=white"></td></tr>
 <tr><td><b>Bases de datos</b></td><td><img alt="SQL" src="https://img.shields.io/badge/SQL-30363D?style=flat"> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-30363D?style=flat&amp;logo=sqlite&amp;logoColor=white"> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-30363D?style=flat&amp;logo=postgresql&amp;logoColor=white"> <img alt="MySQL" src="https://img.shields.io/badge/MySQL-30363D?style=flat&amp;logo=mysql&amp;logoColor=white"> <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-30363D?style=flat&amp;logo=mongodb&amp;logoColor=white"> <img alt="Modelado entidad-relación" src="https://img.shields.io/badge/Modelado_entidad--relación-30363D?style=flat"></td></tr>
 <tr><td><b>Buenas prácticas</b></td><td><img alt="POO" src="https://img.shields.io/badge/POO-30363D?style=flat"> <img alt="Principios SOLID" src="https://img.shields.io/badge/Principios_SOLID-30363D?style=flat"> <img alt="Clean Code" src="https://img.shields.io/badge/Clean_Code-30363D?style=flat"> <img alt="Patrones de diseño" src="https://img.shields.io/badge/Patrones_de_diseño-30363D?style=flat"> <img alt="Code review" src="https://img.shields.io/badge/Code_review-30363D?style=flat"> <img alt="Refactorización" src="https://img.shields.io/badge/Refactorización-30363D?style=flat"></td></tr>
@@ -174,7 +187,7 @@ Construyo aplicaciones web completas, del modelo de datos al panel de administra
 
 <br/>
 
-Junior Full Stack Developer based in Chile, focused on Python and Flask. I've built complete web applications on my own, from the data model to the admin panel, and I teach programming and review student code with a focus on SOLID principles and Clean Code.
+Junior Full Stack Developer based in Chile, focused on Python (Flask, FastAPI) and React. I've built complete web applications on my own, from the data model to the admin panel, as well as offline Android apps with Kotlin and Jetpack Compose. I also teach programming and review student code with a focus on SOLID principles and Clean Code.
 
 I'm looking for my first Full Stack or Backend role, remote or hybrid. English level: B2 (spoken and written).
 
