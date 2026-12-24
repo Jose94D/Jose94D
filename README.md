@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="2056" height="367" alt="240f8ceb-1a40-4314-9cf5-70e26de202c2" src="https://github.com/user-attachments/assets/138fbc32-f840-44ce-8b5f-e51c9379ecb7" />
+<img width="2056" height="367" alt="José Dinamarca: Desarrollador Full Stack, Python, FastAPI, React y Kotlin" src="./perfil_banner.png" />
 
 <br/>
 
